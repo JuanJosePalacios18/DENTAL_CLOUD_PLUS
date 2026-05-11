@@ -1,0 +1,55 @@
+
+/*ESTILOS GENERALES*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --gris-claro:#cccccc;
+    --gris-oscuro:#6B6B6B;
+    --rojo:#68120C;
+    --dorado:#CD9C35;
+    --amarillo:#E8C571;
+    --negro:#0D0D0D;
+    }
+*{
+    margin: 0;
+    padding:0;
+}
+h1,h2,h3,p{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    font-size: 40px;
+    color: var(--amarillo);
+    background-color:var(--negro)
+}
+h2{
+    font-size: 30px;
+    color: var(--amarillo);
+    background-color:var(--negro)
+}
+h3{
+    font-size: 25px;
+    color: var(--rojo);
+}
+p,a {
+    font-size: 20px;
+    color: var(--gris-oscuro);
+}
+
+a{
+   text-decoration: none;
+   color: var(--gris-claro);
+}
+body{
+    font-family: "Montserrat", sans-serif;
+}
+/*ESTILOS GENERALES*/
+
+/*ESTILOS DEL HEADER*/
+
+.header_titulo{
+    text-align: center;
+}
+
+/*ESTILOS DEL HEADER*/

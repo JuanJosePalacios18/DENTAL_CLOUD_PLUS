@@ -1,0 +1,29 @@
+🛠 Herramientas utilizadas:
+
+VS Code ----> Microsoft store ----> vs code
+
+Adobe Color ----> https://color.adobe.com/explore
+
+Google Fonts ----> https://fonts.google.com/?sort=popularity
+
+Responsively -----> https://www.jluislopez.es/diseno-web-responsive/
+
+Iconos -----> https://tablericons.com/ - https://allsvgicons.com/pack/tabler/
+
+Normalize.css ---> https://necolas.github.io/normalize.css/
+
+PEXELS(Imagenes) ---> https://www.pexels.com/
+
+Aplicativo Tamaño de pantalla -----> https://responsively.app/
+
+
+==============================
+Extensiones a utilizar 
+==============================
+
+- "Live Server"
+
+- "IntelliSense for CSS class names in HTML
+
+
+
